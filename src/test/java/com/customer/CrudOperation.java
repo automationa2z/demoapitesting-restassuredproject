@@ -76,7 +76,8 @@ public class CrudOperation {
                 .contentType("application/json")
                 .body(payload)
                 .when()
-                .put("https://api.qaautomationlabs.com/v1/customers/1")
+                // failing the test using non functional url
+                .put("https://api.qaautomationlabs.com/customers/1")
                 .then()
                 .statusCode(200);
     }
